@@ -57,11 +57,13 @@ Chromium), else a tab of the default browser. Closing the window ends the progra
   **World › Version** (Bedrock 26.60+ covers 26.70).
 - **Wheel** zooms, **drag** pans; **G** goes to coordinates, **Home** to the spawn. The tip by
   the cursor: X, Y, Z, the biome, the chunk, a structure; resting there, the vein ore below.
-- **D**: the map at a depth (the slider): rock, the noise caves in black, water and lava of
-  the aquifers, the iron and copper ore veins (**Map › Ore veins** chooses which).
+- **D**: the map at a depth (the slider): rock, the noise caves in black, the carved caves
+  and ravines in brown, water and lava of the aquifers, the iron and copper ore veins
+  (**Map › Ore veins** chooses which).
 - **N**: the surroundings of a position (`x y z`): the nearest ore veins, caves and structures
   with the way and the distance; **3D** by a vein shows it whole, turning, with its centre of
-  mass and its blocks.
+  mass and its blocks; **3D** at the top of the panel shows the ground see-through and the
+  caves under it like roots.
 
 !A vein of iron in 3D
 
@@ -69,8 +71,9 @@ Chromium), else a tab of the default browser. Closing the window ends the progra
 - **F1**: the manual (English, polski).
 
 Exact: the biomes, the terrain height, the noise caves, water and lava underground, the large
-ore veins, the structures' positions (checked in the game on Bedrock 26.70). Not yet: carved
-caves and ravines, the scattered ores (diamonds among them).
+ore veins, the structures' positions (checked in the game on Bedrock 26.70). Carved caves and
+ravines: exact in Java, in Bedrock only the ravines. Not yet: the scattered ores (diamonds among
+them).
 
 ## Licence
 
