@@ -8,17 +8,41 @@
 
 Seed View draws the map of a Minecraft world (Java and Bedrock Edition, 1.18 to 26.x) from its
 seed: the biomes and the exact terrain height, the map at any depth with the noise caves and
-the large iron and copper ore veins, the structures (villages, mansions, monuments, ancient
-cities, strongholds…), the surroundings of a position with an ore vein in 3D, and places of
-your own. It runs on your computer only: a window of its own (Edge, Chrome or Chromium),
+the large iron and copper ore veins, the scattered ores block by block (diamonds, redstone,
+gold…), the structures (villages, mansions, monuments, ancient cities, strongholds,
+mineshafts…), the surroundings of a position with an ore vein in 3D, and places of your own. It runs on your computer only: a window of its own (Edge, Chrome or Chromium),
 nothing leaves the machine.
 
 > **PL.** Mapa świata Minecrafta z jego ziarna (Java i Bedrock, od 1.18): biomy i dokładna
-> wysokość terenu, mapa na dowolnej głębokości z jaskiniami i żyłami rud żelaza i miedzi,
-> struktury, otoczenie pozycji z żyłą w 3D, własne miejsca. Działa tylko na tym komputerze.
+> wysokość terenu, mapa na dowolnej głębokości z jaskiniami, żyłami rud żelaza i miedzi oraz
+> rudami rozproszonymi blok po bloku (diamenty, czerwony kamień, złoto…), struktury, otoczenie
+> pozycji z żyłą w 3D, własne miejsca. Działa tylko na tym komputerze.
 > Podręcznik: docs/podrecznik.md.
 
 !Seed View: biomes with relief, structures and a place
+
+## What it shows
+
+**Underground, at any depth.** The rock at the height of the slider: the noise caves in
+black, the carved caves and ravines, water and lava of the aquifers, the large ore veins.
+
+!The map at y −20: rock, noise caves (black) and iron veins
+
+**Scattered ores, block by block.** At the closest zoom each ore block at the slider's height:
+diamond, redstone, lapis lazuli, gold, iron, copper, coal (and emerald in Java). Below:
+Bedrock, y −50.
+
+!Diamonds (turquoise), redstone, lapis lazuli and gold at y −50
+
+**What is near you.** From a position (`x y z`): the nearest ore veins, diamonds and other
+ores, caves and structures, with the way and the distance.
+
+!The Nearby panel: the nearest iron veins, caves and structures
+
+**In 3D.** A vein whole, turning, with its blocks and centre of mass; or the ground around a
+position see-through, with the caves under it like roots.
+
+!Surroundings in 3D: the see-through ground with a pit, the caves under it like roots
 
 ## Installing
 
@@ -68,12 +92,17 @@ Chromium), else a tab of the default browser. Closing the window ends the progra
 !A vein of iron in 3D
 
 - **P**: a place of your own; the **Places** panel lists them, kept per world.
+- The panels fold section by section (click a title) and have a **Filter…** field at the top:
+  type `village` or `diamond` to keep only what matches.
 - **F1**: the manual (English, polski).
 
 Exact: the biomes, the terrain height, the noise caves, water and lava underground, the large
 ore veins, the structures' positions (checked in the game on Bedrock 26.70). Carved caves and
-ravines: exact in Java, in Bedrock only the ravines. The scattered ores (diamonds among them):
-Java only, Bedrock's are not known yet.
+ravines: exact in Java, in Bedrock only the ravines. The scattered ores: Java's from the
+game's own rules (not yet checked in a Java game); Bedrock's worked out anew for all but emerald and checked against worlds of
+Bedrock's dedicated server and in the game (about 90 % of the blocks shown are right for
+diamond and redstone, less for the ores near the surface). The details:
+docs/walidacja.md.
 
 ## Licence
 
