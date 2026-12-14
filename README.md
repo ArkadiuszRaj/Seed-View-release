@@ -72,8 +72,8 @@ Chromium), else a tab of the default browser. Closing the window ends the progra
 
 Exact: the biomes, the terrain height, the noise caves, water and lava underground, the large
 ore veins, the structures' positions (checked in the game on Bedrock 26.70). Carved caves and
-ravines: exact in Java, in Bedrock only the ravines. Not yet: the scattered ores (diamonds among
-them).
+ravines: exact in Java, in Bedrock only the ravines. The scattered ores (diamonds among them):
+Java only, Bedrock's are not known yet.
 
 ## Licence
 
