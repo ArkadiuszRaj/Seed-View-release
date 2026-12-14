@@ -19,30 +19,30 @@ nothing leaves the machine.
 > pozycji z żyłą w 3D, własne miejsca. Działa tylko na tym komputerze.
 > Podręcznik: docs/podrecznik.md.
 
-!Seed View: biomes with relief, structures and a place
+![Seed View: biomes with relief, structures and a place](img/screenshot.png)
 
 ## What it shows
 
 **Underground, at any depth.** The rock at the height of the slider: the noise caves in
 black, the carved caves and ravines, water and lava of the aquifers, the large ore veins.
 
-!The map at y −20: rock, noise caves (black) and iron veins
+![The map at y −20: rock, noise caves (black) and iron veins](img/glebokosc.png)
 
 **Scattered ores, block by block.** At the closest zoom each ore block at the slider's height:
 diamond, redstone, lapis lazuli, gold, iron, copper, coal (and emerald in Java). Below:
 Bedrock, y −50.
 
-!Diamonds (turquoise), redstone, lapis lazuli and gold at y −50
+![Diamonds (turquoise), redstone, lapis lazuli and gold at y −50](img/rudy.png)
 
 **What is near you.** From a position (`x y z`): the nearest ore veins, diamonds and other
 ores, caves and structures, with the way and the distance.
 
-!The Nearby panel: the nearest iron veins, caves and structures
+![The Nearby panel: the nearest iron veins, caves and structures](img/otoczenie.png)
 
 **In 3D.** A vein whole, turning, with its blocks and centre of mass; or the ground around a
 position see-through, with the caves under it like roots.
 
-!Surroundings in 3D: the see-through ground with a pit, the caves under it like roots
+![Surroundings in 3D: the see-through ground with a pit, the caves under it like roots](img/otoczenie-3d.png)
 
 ## Installing
 
@@ -89,7 +89,7 @@ Chromium), else a tab of the default browser. Closing the window ends the progra
   mass and its blocks; **3D** at the top of the panel shows the ground see-through and the
   caves under it like roots.
 
-!A vein of iron in 3D
+![A vein of iron in 3D](img/zyla-3d.png)
 
 - **P**: a place of your own; the **Places** panel lists them, kept per world.
 - The panels fold section by section (click a title) and have a **Filter…** field at the top:
