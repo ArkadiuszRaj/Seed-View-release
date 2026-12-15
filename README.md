@@ -99,7 +99,7 @@ Chromium), else a tab of the default browser. Closing the window ends the progra
 Exact: the biomes, the terrain height, the noise caves, water and lava underground, the large
 ore veins, the structures' positions (checked in the game on Bedrock 26.70). Carved caves and
 ravines: exact in Java, in Bedrock only the ravines. The scattered ores: Java's from the
-game's own rules (not yet checked in a Java game); Bedrock's worked out anew for all but emerald and checked against worlds of
+game's own rules (not yet checked in a Java game); Bedrock's worked out anew, emerald included, and checked against worlds of
 Bedrock's dedicated server and in the game (about 90 % of the blocks shown are right for
 diamond and redstone, less for the ores near the surface). The details:
 docs/walidacja.md.
