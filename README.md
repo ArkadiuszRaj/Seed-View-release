@@ -29,7 +29,7 @@ black, the carved caves and ravines, water and lava of the aquifers, the large o
 ![The map at y −20: rock, noise caves (black) and iron veins](img/glebokosc.png)
 
 **Scattered ores, block by block.** At the closest zoom each ore block at the slider's height:
-diamond, redstone, lapis lazuli, gold, iron, copper, coal (and emerald in Java). Below:
+diamond, redstone, lapis lazuli, gold, iron, copper, coal and emerald (in the mountains). Below:
 Bedrock, y −50.
 
 ![Diamonds (turquoise), redstone, lapis lazuli and gold at y −50](img/rudy.png)
@@ -43,6 +43,11 @@ ores, caves and structures, with the way and the distance.
 position see-through, with the caves under it like roots.
 
 ![Surroundings in 3D: the see-through ground with a pit, the caves under it like roots](img/otoczenie-3d.png)
+
+**The Nether.** Its biomes, nether fortresses, bastion remnants and ruined portals, in Java and
+Bedrock alike.
+
+![The Nether: its biomes, fortresses (N) and bastions (B)](img/nether.png)
 
 ## Installing
 
