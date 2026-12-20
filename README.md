@@ -60,7 +60,7 @@ included):
 | Windows, portable | `seed-viewer-<version>-win64.zip` | unzip anywhere, run `seed-viewer.exe` |
 | Debian, Ubuntu | `seed-viewer_<version>_amd64.deb` | `sudo apt install ./seed-viewer_<version>_amd64.deb`; the menu entry, `seed-viewer` on the command line |
 | any Linux | `seed-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `seed-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
+| macOS (Apple silicon) | `seed-viewer-<version>-macos-arm64.zip` | Seed View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 The SHA-256 of every file is in the notes of the release. The manual as PDF:
 [Seed-View-manual.pdf](https://github.com/ArkadiuszRaj/Seed-View-release/releases/latest/download/Seed-View-manual.pdf),
